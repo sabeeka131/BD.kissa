@@ -1,0 +1,114 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🎂</title>
+
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Dancing+Script:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- Navigation menu -->
+  <nav class="site-nav">
+    <a href="birthday.html">Birthday Cake 🎂</a>
+  </nav>
+
+  <main class="content-card birthday-card">
+
+    <div class="decoration-row">🎀 🍓 ✨ 🎀</div>
+
+    <p class="eyebrow">A little birthday celebration</p>
+    <h1>Cakecakeeeee yayay♡</h1>
+
+    <p>Enter your ageeeeee</p>
+
+    <!-- Age input and cake creation -->
+    <div class="age-controls">
+      <label for="ageInput">Birthday age:</label>
+
+      <input
+        type="number"
+        id="ageInput"
+        min="14"
+        max="17"
+        value="0"
+      >
+
+      <button id="createCakeButton" type="button">
+        Create yur cakeeee 🎂
+      </button>
+    </div>
+
+    <p id="ageMessage" aria-live="polite">
+      cake s w8ing -_-
+    </p>
+
+    <!-- Birthday cake -->
+    <section class="cake-scene" aria-label="Birthday cake">
+
+      <div id="candles" class="candles"></div>
+
+      <div class="cake">
+        <div class="cake-top"></div>
+
+        <div class="cake-middle">
+          <span class="cake-sprinkles">· ✦ · ✧ · ✦ ·</span>
+        </div>
+
+        <div class="cake-bottom">
+          <span class="cake-decoration">♡　♡　♡</span>
+        </div>
+
+        <div class="cake-plate"></div>
+      </div>
+
+    </section>
+
+    <!-- Blow out candles -->
+    <button id="blowButton" class="main-button" type="button">
+      💨 PRESS HERE TO BLOW DA CANDLES!
+    </button>
+
+    <p id="candleMessage" class="birthday-message" aria-live="polite">
+      lol badmoshhhh
+    </p>
+
+    <!-- Celebration -->
+    <section
+      id="celebrationMessage"
+      class="celebration-message"
+      hidden
+    >
+      <h2>HAPPY BIRTHDAYYYYAYAYYAYA</h2>
+
+      <p>May your day be as sweet as this cake ^^</p>
+
+      <div class="kitty-party">🐱 🎀 🐱</div>
+
+      <button
+        id="celebrateAgainButton"
+        class="secondary-button"
+        type="button"
+      >
+        Celebrate again! 🎊
+      </button>
+    </section>
+
+    <div
+      id="partyEffects"
+      class="party-effects"
+      aria-hidden="true"
+    ></div>
+
+  </main>
+
+</body>
+</html>
